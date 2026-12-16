@@ -1,0 +1,32 @@
+{
+  "name": "만석냥 버스",
+  "short_name": "만석냥 버스",
+  "description": "고양이 무리를 골라 다섯 대의 버스를 빈자리 없이 채우는 퍼즐 게임. 바닷마을 여섯 노선과 매일 바뀌는 오늘의 배차에 도전하세요.",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#203c45",
+  "background_color": "#162934",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
